@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_home" android:title="Trang chủ" android:icon="@drawable/ic_home"/>
+    <item android:id="@+id/menu_qr" android:title="Quét QR" android:icon="@drawable/ic_qr"/>
+    <item android:id="@+id/menu_history" android:title="Lịch sử" android:icon="@drawable/ic_history"/>
+    <item android:id="@+id/menu_profile" android:title="Cá nhân" android:icon="@drawable/ic_user"/>
+</menu>
+
